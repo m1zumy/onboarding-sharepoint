@@ -1,15 +1,6 @@
 import { readFileSync } from "node:fs";
 import { limparCpf, limparData, limparEmail, limparNome } from "./limpeza.ts";
-
-type Colaborador = {
-  nome: string;
-  cpf: string;
-  email: string;
-  cargo: string;
-  admissao: string;
-  departamento: string;
-  telefone: string;
-};
+import { validar, type Colaborador } from "./validacao.ts";
 
 const lerPlanilha = (caminho: string) => {
   const texto = readFileSync(caminho, "utf-8")
@@ -17,11 +8,13 @@ const lerPlanilha = (caminho: string) => {
   const colaboradores: Colaborador[] = [];
 
 
-  for (const linha of linhas.slice(1)) {
-    const colunas = linha.split(";")
+  for (let i = 1; i < linhas.length ; i++) {
+    const linha = linhas[i]
     if (linha.replaceAll(";", "").trim() === "") continue;
+    const colunas = linha.split(";")
     
     colaboradores.push({
+      linha: i + 1,
       nome: limparNome(colunas[0] ?? ""),
       cpf: limparCpf(colunas[1] ?? ""),
       email: limparEmail(colunas[2] ?? ""),
@@ -36,4 +29,34 @@ const lerPlanilha = (caminho: string) => {
   
 };
 
-console.table(lerPlanilha("dados/empresa-a.csv"))
+const separar = (colaboradores: Colaborador[]) => {
+
+  const aprovados: Colaborador[] = []
+  const rejeitados: { linha: number; nome: string; erros: string }[] = []
+  const cpfsVistos: string[] = []
+
+  for (const colaborador of colaboradores) {
+    const erros = validar(colaborador)
+    if (cpfsVistos.includes(colaborador.cpf)) erros.push("cpf repetido")
+
+    if (erros.length > 0) {
+      rejeitados.push({
+        linha: colaborador.linha,
+        nome: colaborador.nome,
+        erros: erros.join(", "),
+      })
+      continue
+    }
+
+    cpfsVistos.push(colaborador.cpf);
+    aprovados.push(colaborador)
+  }
+
+  return { aprovados, rejeitados }
+}
+
+const { aprovados, rejeitados } = separar(lerPlanilha("dados/empresa-a.csv"))
+
+console.log(`Aprovados: ${aprovados.length}`)
+console.log(`Rejeitados: ${rejeitados.length}`)
+console.table(rejeitados)
