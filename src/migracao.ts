@@ -1,3 +1,4 @@
+import { banco, gravar } from "./banco.ts"
 import { readFileSync } from "node:fs";
 import { limparCpf, limparData, limparEmail, limparNome } from "./limpeza.ts";
 import { validar, type Colaborador } from "./validacao.ts";
@@ -60,3 +61,7 @@ const { aprovados, rejeitados } = separar(lerPlanilha("dados/empresa-a.csv"))
 console.log(`Aprovados: ${aprovados.length}`)
 console.log(`Rejeitados: ${rejeitados.length}`)
 console.table(rejeitados)
+
+await gravar("empresa-a", aprovados)
+await banco.end()
+console.log("Gravados no banco!")
