@@ -1,0 +1,42 @@
+Nome;CPF;Email;Cargo;Admissao;Departamento;Telefone
+ana souza;000.000.001-91;ana.souza@empresa-a.example;Analista de RH;05/03/2024;Recursos Humanos;(11) 90000-0001
+Bruno Lima;00000000272;bruno.lima@empresa-a.example;Desenvolvedor;20/11/2023;Tecnologia;(11) 90000-0002
+Carla Dias;000.000.003-54;carla.dias@empresa-a.example;Designer;01/07/2022;Marketing;(11) 90000-0003
+Diego Alves;000.000.004-34;diego.alves#empresa-a.example;Vendedor;10/01/2025;Comercial;(11) 90000-0004
+Elisa Rocha;000.000.005-15;ELISA.ROCHA@EMPRESA-A.EXAMPLE;Gerente Comercial;15/08/2021;Comercial;(11) 90000-0005
+Fábio Nunes;000.000.006-04;fabio.nunes@empresa-a.example;Analista de Suporte;12/02/2024;Tecnologia;(11) 90000-0006
+  GABRIELA   MARTINS ;000.000.007-87;gabriela.martins@empresa-a.example;Assistente Financeiro;03/06/2023;Financeiro;(11) 90000-0007
+Henrique Barbosa;000.000.008-68;henrique.barbosa@empresa-a.example;Contador;18/09/2020;Financeiro;(11) 90000-0008
+Isabela Castro;;isabela.castro@empresa-a.example;Coordenadora de RH;22/04/2019;Recursos Humanos;(11) 90000-0009
+João Pedro da Silva;000.000.010-82;joao.silva@empresa-a.example;Estagiário de TI;01/02/2025;Tecnologia;(11) 90000-0010
+Karina Lopes;000.000.011-63;karina.lopes@empresa-a.example;Analista de Marketing;2022-10-14;Marketing;(11) 90000-0011
+Lucas Ferreira;000.000.012-44;lucas.ferreira@empresa-a.example;Desenvolvedor;7/5/2024;Tecnologia;(11) 90000-0012
+Mariana Gomes;000.000.013-25;mariana.gomes@empresa-a.example;Recepcionista;11/03/2023;Administrativo;(11) 90000-0013
+Natália Ribeiro;000.000.014-06;natalia.ribeiro@empresa-a.example;Advogada;31/02/2021;Jurídico;(11) 90000-0014
+Otávio Mendes;1234567890;otavio.mendes@empresa-a.example;Motorista;09/12/2022;Logística;(11) 90000-0015
+Patrícia Araújo;000.000.016-78;patricia.araujo@empresa-a.example;Analista de Folha;16/08/2023;Recursos Humanos;(11) 90000-0016
+Rafael dos Santos;000.000.017-59;rafael.santos@empresa-a.example;Auxiliar de Logística;02/09/2024;Logística;(11) 90000-0017
+Sabrina Teixeira;000.000.018-30;;Vendedora;19/07/2023;Comercial;(11) 90000-0018
+Thiago Cardoso;000.000.019-10;thiago.cardoso@empresa-a.example;Analista de Dados;28/02/2022;Tecnologia;(11) 90000-0019
+Vanessa Moreira;000.000.020-54;vanessa.moreira@empresa-a.example;Assistente Administrativo;06/11/2024;Administrativo;(11) 90000-0020
+;;;;;;
+William Freitas;111.111.111-11;william.freitas@empresa-a.example;Supervisor de Logística;13/05/2020;Logística;(11) 90000-0021
+Yasmin Correia;000.000.022-16;yasmin.correia@empresa-a.example;Social Media;21/03/2025;Marketing;(11) 90000-0022
+André Pinto;000.000.023-05;andre.pinto@empresa-a.example;Comprador;04/10/2021;Administrativo;(11) 90000-0023
+Beatriz Monteiro;000.000.024-88;beatriz.monteiro@empresa-a.example;;17/06/2022;Financeiro;(11) 90000-0024
+Caio Batista;000.000.025-69;caio.batista@empresa-a.example;Técnico de Redes;29/02/2024;Tecnologia;(11) 90000-0025
+Daniela Campos;000.000.026-40;daniela.campos@empresa-a.example;Gerente de RH;08/01/2018;Recursos Humanos;(11) 90000-0026
+Eduardo Vieira;000.000.027-20;eduardo.vieira@empresa-a.example;Vendedor;;Comercial;(11) 90000-0027
+Fernanda Rezende;000.000.028-01;fernanda.rezende@empresa-a.example;Assistente Jurídico;30/04/2024;Jurídico;(11) 90000-0028
+Gustavo Farias;000.000.029-92;gustavo.farias@empresa-a.example;Auxiliar de Limpeza;12/12/2022;Administrativo;(11) 90000-0029
+Helena da Costa;000.000.030-26;helena.costa@empresa-a.example;Diretora Financeira;01/03/2017;Financeiro;(11) 90000-0030
+Igor Machado;000.000.031-07;igor.machado@empresa-a.example;Desenvolvedor;26/08/2024;Tecnologia;(11) 90000-0031
+Juliana Peixoto;000.000.032-98;juliana.peixoto@empresa-a.example;Analista de Benefícios;15/05/2023;Recursos Humanos;(11) 90000-0032
+Leonardo Cunha;000.000.033-79;leonardo.cunha@empresa-a.example;Estoquista;10/07/2024;Logística;(11) 90000-0033
+Lucas Ferreira;000.000.012-44;lucas.ferreira@empresa-a.example;Desenvolvedor;7/5/2024;Tecnologia;(11) 90000-0012
+;000.000.034-50;michele.duarte@empresa-a.example;Vendedora;05/02/2022;Comercial;(11) 90000-0034
+Nicolas Azevedo;000.000.035-30;nicolas.azevedo@empresa-a.example;Jovem Aprendiz;03/02/2025;Administrativo;(11) 90000-0035
+Olívia Tavares;000.000.036-11;olivia.tavares@empresa-a.example;Designer;27/11/2023;Marketing;(11) 90000-0036
+Paulo Henrique Borges;000.000.037-00;paulo.borges@empresa-a.example;Analista Contábil;14/04/2021;Financeiro;(11) 90000-0037
+Renata Siqueira;000.000.038-83;renata.siqueira@empresa-a.example;Advogada;20/06/2024;Jurídico;(11) 90000-0038
+Samuel Pires;000.000.039-64;samuel.pires@empresa-a.example;Analista de Suporte;09/09/2022;Tecnologia;(11) 90000-0039

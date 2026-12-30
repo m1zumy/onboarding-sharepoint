@@ -1,0 +1,7 @@
+#arquivos node
+
+node_modules/
+
+#arquivo sensivel rs
+
+.env
