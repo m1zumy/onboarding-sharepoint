@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import { limparCpf, limparData, limparEmail, limparNome } from "./limpeza.ts";
 
 type Colaborador = {
   nome: string;
@@ -15,15 +16,17 @@ const lerPlanilha = (caminho: string) => {
   const linhas = texto.trim().split(/\r?\n/)
   const colaboradores: Colaborador[] = [];
 
+
   for (const linha of linhas.slice(1)) {
     const colunas = linha.split(";")
-
+    if (linha.replaceAll(";", "").trim() === "") continue;
+    
     colaboradores.push({
-      nome: colunas[0] ?? "",
-      cpf: colunas[1] ?? "",
-      email: colunas[2] ?? "",
+      nome: limparNome(colunas[0] ?? ""),
+      cpf: limparCpf(colunas[1] ?? ""),
+      email: limparEmail(colunas[2] ?? ""),
       cargo: colunas[3] ?? "",
-      admissao: colunas[4] ?? "",
+      admissao: limparData(colunas[4] ?? ""),
       departamento: colunas[5] ?? "",
       telefone: colunas[6] ?? "",
     })
