@@ -24,7 +24,7 @@ const calcularDigito = (numeros: string) => {
 
 export const cpfValido = (cpf: string) => {
   if (cpf.length !== 11) return false;
-  if (cpf == cpf.charAt(0).repeat(11)) return false;
+  if (cpf === cpf.charAt(0).repeat(11)) return false;
 
   const digito1 = calcularDigito(cpf.slice(0, 9))
   const digito2 = calcularDigito(cpf.slice(0, 10))

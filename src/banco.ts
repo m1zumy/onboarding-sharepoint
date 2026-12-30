@@ -37,3 +37,17 @@ export const gravar = async (cliente: string, colaboradores: Colaborador[]) => {
     conn.release()
   }
 }
+
+export const listar = async (cliente: string) => {
+  const resultado = await banco.query(
+    `select co.id, co.nome, co.cpf, co.email, co.cargo,
+      co.admissao::text as admissao, co.departamento
+    from colaboradores co
+    join clientes cl on cl.id = co.cliente_id
+    where cl.nome = $1
+    order by co.nome`,
+    [cliente],
+  );
+
+  return resultado.rows;
+};
