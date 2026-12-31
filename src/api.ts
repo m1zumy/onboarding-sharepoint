@@ -5,7 +5,7 @@ import { buscarUsuario, pode } from "./permissoes.ts"
 const app = Fastify({ logger: true })
 
 const mascararCpf = (cpf: string) => {
-  return `***-***-${cpf.slice(6, 9)}-**`
+  return `***.***.${cpf.slice(6, 9)}-**`
 }
 
 app.get<{ Params: { cliente: string } }>("/clientes/:cliente/colaboradores", async (req, reply) => {

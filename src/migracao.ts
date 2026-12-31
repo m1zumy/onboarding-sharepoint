@@ -56,12 +56,15 @@ const separar = (colaboradores: Colaborador[]) => {
   return { aprovados, rejeitados }
 }
 
-const { aprovados, rejeitados } = separar(lerPlanilha("dados/empresa-a.csv"))
+const cliente = process.argv[2]
+if (!cliente) throw new Error("faltou o cliente, ex: empresa-a")
+
+const { aprovados, rejeitados } = separar(lerPlanilha(`dados/${cliente}.csv`))
 
 console.log(`Aprovados: ${aprovados.length}`)
 console.log(`Rejeitados: ${rejeitados.length}`)
 console.table(rejeitados)
 
-await gravar("empresa-a", aprovados)
+await gravar(cliente, aprovados)
 await banco.end()
 console.log("Gravados no banco!")
